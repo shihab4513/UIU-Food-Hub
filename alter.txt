@@ -1,0 +1,5 @@
+ALTER TABLE `user` ADD `referral_code` VARCHAR(20) NOT NULL AFTER `rand_str`;
+
+ALTER TABLE `user` ADD `from_referral_code` VARCHAR(20) NOT NULL AFTER `referral_code`;
+
+ALTER TABLE `setting` ADD `referral_amt` INT NOT NULL AFTER `website_close_msg`;
